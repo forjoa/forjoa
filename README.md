@@ -15,6 +15,7 @@ apps people use them through.
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**pocket-agent**](https://github.com/forjoa/pocket-agent) | React Native chat app on top of a streaming, tool-calling Claude agent. Live tool activity, NDJSON streaming, tested agent loop. | Expo · RN · Hono · Claude API |
+| [**grounded**](https://github.com/forjoa/grounded) | Cited answers over your docs: hybrid retrieval (BM25 + embeddings, RRF), Claude citations and a retrieval eval harness in CI. | TypeScript · RAG · evals |
 | [**learn-loop-app**](https://github.com/forjoa/learn-loop-app) · [web](https://github.com/forjoa/learn-loop) · [api](https://github.com/forjoa/learn-loop-backend) | Learning platform: mobile app, web frontend and backend. | Expo · RN · TypeScript |
 | [**strata**](https://github.com/forjoa/strata) | Engineering-first baseline for AI-assisted projects. | Claude Code · conventions |
 | [**intelligent-document-processing**](https://github.com/forjoa/intelligent-document-processing) | Send an invoice, get structured data back. | Python · LLMs |
