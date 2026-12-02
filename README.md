@@ -1,18 +1,38 @@
-<img src="https://cdna.artstation.com/p/assets/images/images/045/654/474/original/mustafa-cerci-yeni-abonef2004-alpha.gif?1643219590" style="width: 100%; display: block; margin: auto; "/>
+# Hi, I'm Joaquín 👋
 
-# Hi everyone 👋!
+**AI Software Engineer** based in Madrid. I build LLM-powered products end to end: agents with tool calling,
+retrieval over knowledge bases, conversational flows wired to real business systems, and the web and mobile
+apps people use them through.
 
-My name is Joaquin Trujillo, I'm a web aplication developer based in Madrid. Always practicing by making my own projects because "the best way to learn to code, is coding!".
-Currently specializing in React, Node.js and Next.js.
+- 🤖 Day to day: production conversational AI — agent orchestration, tool calling against internal APIs, embeddings and knowledge retrieval, multi-provider LLM routing.
+- 📱 On the side: React Native / Expo apps and full-stack TypeScript.
+- 🧪 What I care about: agents that are testable, observable and cheap to run, not just impressive in a demo.
 
-## My portfolio 👜
+🌐 Portfolio: **[joaquin-trujillo-portfolio.vercel.app](https://joaquin-trujillo-portfolio.vercel.app/)**
 
-https://joa-dev-portfolio.vercel.app/
+## Featured work
 
-## Tech learnings 🛠️
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**pocket-agent**](https://github.com/forjoa/pocket-agent) | React Native chat app on top of a streaming, tool-calling Claude agent. Live tool activity, NDJSON streaming, tested agent loop. | Expo · RN · Hono · Claude API |
+| [**learn-loop-app**](https://github.com/forjoa/learn-loop-app) · [web](https://github.com/forjoa/learn-loop) · [api](https://github.com/forjoa/learn-loop-backend) | Learning platform: mobile app, web frontend and backend. | Expo · RN · TypeScript |
+| [**strata**](https://github.com/forjoa/strata) | Engineering-first baseline for AI-assisted projects. | Claude Code · conventions |
+| [**intelligent-document-processing**](https://github.com/forjoa/intelligent-document-processing) | Send an invoice, get structured data back. | Python · LLMs |
+| [**chatbots**](https://github.com/forjoa/chatbots) | AI receptionist demos (clinic and restaurant) showing exactly what the bot knows. | TypeScript · LLMs |
+| [**spendly**](https://github.com/forjoa/spendly) | SaaS to automate expense tracking. | Next.js · TypeScript |
+| [**dataforge**](https://github.com/forjoa/dataforge) | Open-source ETL playground. | TypeScript |
 
-- <p style="height: 30px ;display: flex; align-items: center;">Backend: Node.js&nbsp;<img style="aspect-ratio: 1/1; width: 16px;" src="./icons/nodedotjs.svg" />, Express&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/express.svg" />, Spring&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/spring.svg" /></p>
-- <p style="display: flex; align-items: center;">Frontend: React&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/react.svg" />, HTML5&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/html5.svg"/>, CSS3&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/css3.svg"/>, Tailwind&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/tailwindcss.svg"/></p>
-- <p style="display: flex; align-items: center;">Database: MySQL&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/mysql.svg" />, PostgreSQL&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/postgresql.svg" />, Supabase&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/supabase.svg" /></p>
-- <p style="display: flex; align-items: center;">Fullstack: Next.js&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/nextdotjs.svg" /></p>
-- <p style="display: flex; align-items: center;">Programming languages: JavaScript&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/javascript.svg" />, TypeScript&nbsp;<img style="aspect-ratio: 1/1; width: 22px;" src="./icons/typescript.svg" /> and much more...</p>
+## Stack
+
+**AI:** LLM agents & tool calling · RAG / embeddings · MCP · Claude, GPT and Gemini APIs · LiteLLM · evals  
+**Mobile & web:** React Native · Expo · React · Next.js · Tailwind  
+**Backend:** Node.js · TypeScript · Hono / Express · Redis · PostgreSQL · Supabase  
+**Tooling:** GitHub Actions · Vitest / Jest · Claude Code
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,redis,postgres,supabase,tailwind,python,githubactions&theme=dark" alt="Tech stack" />
+</p>
+
+## Contact
+
+Open to talk about AI products and React Native — reach me through the [portfolio](https://joaquin-trujillo-portfolio.vercel.app/) or [LinkedIn](https://www.linkedin.com/in/joaquin-trujillo-851547254/).
