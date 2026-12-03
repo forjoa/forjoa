@@ -32,6 +32,9 @@ apps people use them through.
 | [**llm-eval-kit**](https://github.com/forjoa/llm-eval-kit) | Graders, LLM-as-judge, p50/p95 and case-level regression reports against a baseline |
 | [**llm-resilience**](https://github.com/forjoa/llm-resilience) | Jittered backoff with Retry-After, circuit breakers, model fallback chains |
 | [**llm-json**](https://github.com/forjoa/llm-json) | Extract, repair and validate JSON from model output, with self-correcting retries |
+| [**agent-tools**](https://github.com/forjoa/agent-tools) | Define tools once with zod: API JSON Schema + parallel executor with timeouts and model-readable errors |
+| [**stream-lines**](https://github.com/forjoa/stream-lines) | NDJSON and SSE parsing for fetch streams in Node, browsers and React Native |
+| [**rn-offline-queue**](https://github.com/forjoa/rn-offline-queue) | Persistent offline queue for React Native with backoff and idempotency keys |
 | [**convo-trim**](https://github.com/forjoa/convo-trim) | Token-budget trimming that never splits a tool_use from its tool_result |
 | [**use-streaming-text**](https://github.com/forjoa/use-streaming-text) | React / React Native hook for a smooth, adaptive reveal of streamed tokens |
 
