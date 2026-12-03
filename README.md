@@ -23,6 +23,20 @@ apps people use them through.
 | [**spendly**](https://github.com/forjoa/spendly) | SaaS to automate expense tracking. | Next.js · TypeScript |
 | [**dataforge**](https://github.com/forjoa/dataforge) | Open-source ETL playground. | TypeScript |
 
+## Open source toolkit for production LLM apps
+
+| Library | What it solves |
+| --- | --- |
+| [**mcp-notes**](https://github.com/forjoa/mcp-notes) | MCP server: a persistent, searchable notebook for AI assistants, tested through a real MCP client |
+| [**prompt-guard**](https://github.com/forjoa/prompt-guard) | Prompt-injection defenses: explainable detection rules + spotlighting of untrusted tool output |
+| [**llm-eval-kit**](https://github.com/forjoa/llm-eval-kit) | Graders, LLM-as-judge, p50/p95 and case-level regression reports against a baseline |
+| [**llm-resilience**](https://github.com/forjoa/llm-resilience) | Jittered backoff with Retry-After, circuit breakers, model fallback chains |
+| [**llm-json**](https://github.com/forjoa/llm-json) | Extract, repair and validate JSON from model output, with self-correcting retries |
+| [**convo-trim**](https://github.com/forjoa/convo-trim) | Token-budget trimming that never splits a tool_use from its tool_result |
+| [**use-streaming-text**](https://github.com/forjoa/use-streaming-text) | React / React Native hook for a smooth, adaptive reveal of streamed tokens |
+
+All typed, tested and with CI.
+
 ## Stack
 
 **AI:** LLM agents & tool calling · RAG / embeddings · MCP · Claude, GPT and Gemini APIs · LiteLLM · evals  
