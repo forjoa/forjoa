@@ -10,18 +10,28 @@ apps people use them through.
 
 🌐 Portfolio: **[joaquin-trujillo-portfolio.vercel.app](https://joaquin-trujillo-portfolio.vercel.app/)**
 
+## Try it live
+
+| Demo | What you can do |
+| --- | --- |
+| [**LLM toolkit playground**](https://llm-toolkit-playground.vercel.app) | Poke at 8 of the libraries below in your browser: injection guard, JSON repair, context trimming, smooth streaming, retries & circuit breakers, evals |
+| [**Grounded**](https://grounded-citations.vercel.app) | Hybrid retrieval and its evals running client-side; cited answers from free models |
+| [**Pocket Agent**](https://pocket-agent-demo.vercel.app) | The Expo app on the web, talking to its tool-calling agent API |
+
+Demos that call a model use free models through OpenRouter: bring your own free key, it stays in your browser.
+
 ## Featured work
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**pocket-agent**](https://github.com/forjoa/pocket-agent) | React Native chat app on a streaming, tool-calling Claude agent. Tools can run on the server or on the phone (location, battery) through a signed pause/resume protocol; multiple chats, Markdown, auth + rate limiting. | Expo · RN · Hono · Claude API |
-| [**grounded**](https://github.com/forjoa/grounded) | Cited answers over your docs: hybrid retrieval (BM25 + embeddings, RRF), optional LLM query expansion, Claude citations and a retrieval eval harness in CI. | TypeScript · RAG · evals |
-| [**learn-loop-app**](https://github.com/forjoa/learn-loop-app) · [web](https://github.com/forjoa/learn-loop) · [api](https://github.com/forjoa/learn-loop-backend) | Learning platform: topics, live chat and AI-generated practice exams (cached per topic, rate limited). | Expo · RN · React · Express · Gemini |
+| [**pocket-agent**](https://github.com/forjoa/pocket-agent) · [live](https://pocket-agent-demo.vercel.app) | React Native chat app on a streaming, tool-calling agent (Claude, or free models via OpenRouter). Tools can run on the server or on the phone (location, battery) through a signed pause/resume protocol; multiple chats, Markdown, auth + rate limiting. | Expo · RN · Hono · Claude API |
+| [**grounded**](https://github.com/forjoa/grounded) · [live](https://grounded-citations.vercel.app) | Cited answers over your docs: hybrid retrieval (BM25 + embeddings, RRF), optional LLM query expansion, Claude citations and a retrieval eval harness in CI. | TypeScript · RAG · evals |
+| [**learn-loop-app**](https://github.com/forjoa/learn-loop-app) · [web](https://learn-loop-platform.vercel.app) · [api](https://github.com/forjoa/learn-loop-backend) | Learning platform: topics, live chat and AI-generated practice exams (cached per topic, rate limited). | Expo · RN · React · Express · Gemini |
 | [**strata**](https://github.com/forjoa/strata) | Engineering-first baseline for AI-assisted projects. | Claude Code · conventions |
-| [**intelligent-document-processing**](https://github.com/forjoa/intelligent-document-processing) | Send an invoice, get structured data back. | Python · LLMs |
-| [**chatbots**](https://github.com/forjoa/chatbots) | AI receptionist demos (clinic and restaurant) showing exactly what the bot knows. | TypeScript · LLMs |
+| [**intelligent-document-processing**](https://github.com/forjoa/intelligent-document-processing) · [live](https://intelligent-document-processing-eosin.vercel.app) | Send an invoice, get structured data back. | Python · LLMs |
+| [**chatbots**](https://github.com/forjoa/chatbots) · [live](https://chatbots-lemon.vercel.app) | AI receptionist demos (clinic and restaurant) showing exactly what the bot knows. | TypeScript · LLMs |
 | [**spendly**](https://github.com/forjoa/spendly) | SaaS to automate expense tracking. | Next.js · TypeScript |
-| [**dataforge**](https://github.com/forjoa/dataforge) | Open-source ETL playground. | TypeScript |
+| [**dataforge**](https://github.com/forjoa/dataforge) · [live](https://dataforge-beta.vercel.app) | Open-source ETL playground. | TypeScript |
 
 ## Open source toolkit for production LLM apps
 
@@ -38,7 +48,7 @@ apps people use them through.
 | [**convo-trim**](https://github.com/forjoa/convo-trim) | Token-budget trimming that never splits a tool_use from its tool_result |
 | [**use-streaming-text**](https://github.com/forjoa/use-streaming-text) | React / React Native hook for a smooth, adaptive reveal of streamed tokens |
 
-All typed, tested and with CI.
+All typed, tested and with CI. Install any of them with `npm i github:forjoa/<name>`, or try them in the [playground](https://llm-toolkit-playground.vercel.app).
 
 ## Stack
 
