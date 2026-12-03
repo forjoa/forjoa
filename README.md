@@ -19,6 +19,7 @@ apps people use them through.
 | [**Pocket Agent**](https://pocket-agent-demo.vercel.app) | The Expo app on the web, talking to its tool-calling agent API |
 
 Demos that call a model use free models through OpenRouter: bring your own free key, it stays in your browser.
+Uptime of everything deployed: [demo-status](https://github.com/forjoa/demo-status) (checked every 6 hours).
 
 ## Featured work
 
