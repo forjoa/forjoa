@@ -15,7 +15,7 @@ apps people use them through.
 | Demo | What you can do |
 | --- | --- |
 | [**LLM toolkit playground**](https://llm-toolkit-playground.vercel.app) | Poke at 8 of the libraries below in your browser: injection guard, JSON repair, context trimming, smooth streaming, retries & circuit breakers, evals |
-| [**Grounded**](https://grounded-citations.vercel.app) | Hybrid retrieval and its evals running client-side; cited answers from free models |
+| [**Grounded**](https://grounded-citations.vercel.app) | Drop in your own Markdown/text docs and get cited answers; hybrid retrieval and its evals run client-side |
 | [**Pocket Agent**](https://pocket-agent-demo.vercel.app) | The Expo app on the web, talking to its tool-calling agent API |
 
 Demos that call a model use free models through OpenRouter: bring your own free key, it stays in your browser.
