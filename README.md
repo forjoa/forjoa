@@ -32,7 +32,7 @@ Uptime of everything deployed: [demo-status](https://github.com/forjoa/demo-stat
 | [**intelligent-document-processing**](https://github.com/forjoa/intelligent-document-processing) · [live](https://intelligent-document-processing-eosin.vercel.app) | Send an invoice, get structured data back. | Python · LLMs |
 | [**chatbots**](https://github.com/forjoa/chatbots) · [live](https://chatbots-lemon.vercel.app) | AI receptionist demos (clinic and restaurant) showing exactly what the bot knows. | TypeScript · LLMs |
 | [**spendly**](https://github.com/forjoa/spendly) | SaaS to automate expense tracking. | Next.js · TypeScript |
-| [**dataforge**](https://github.com/forjoa/dataforge) · [live](https://dataforge-beta.vercel.app) | Open-source ETL playground. | TypeScript |
+| [**dataforge**](https://github.com/forjoa/dataforge) · [live](https://dataforge-beta.vercel.app) | pandas exercises on real datasets: Python runs in the browser (Pyodide), tasks graded automatically. | TypeScript |
 
 ## Open source toolkit for production LLM apps
 
